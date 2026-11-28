@@ -88,6 +88,11 @@ ANNOUNCE_WORDS = ["فتح باب الترشيح", "بدء التسجيل", "ان
 EXAM_ANNOUNCE_WORDS = ["مذكرة", "إعلان عن مباراة", "تنظيم مباراة", "إجراء مباراة",
                        "الانتقاء الأولي", "الاختبارات الكتابية", "استدعاء", "الاستدعاءات", "تنظيم", "إجراء", "موعد", "تاريخ", "مواعيد", "بلاغ",
                   "فتح التسجيل", "الإعلان عن", "منصة", "دورة"]
+# News ABOUT results (cancelled, criticised, discussed) is never the list itself.
+RESULT_NOISE_WORDS = ["تلغي", "إلغاء", "ألغت", "يلغي", "تحتج", "احتجاج", "هزالة", "تطالب", "يطالب",
+                      "جدل", "انتقاد", "طعون", "طعن", "تظلم", "نقابة", "نقابات", "النقابات",
+                      "الوزير", "برادة", "لقاء", "حوار", "غضب", "استياء", "فضيحة", "تلاعب",
+                      "مصدر", "مرتقب", "موعد الإعلان", "متى", "قريبا", "تأخر", "تأجيل"]
 # News that talks about the exam/movement but is not the memo yet.
 NOT_YET_WORDS = ["مرتقب", "تأجيل", "تؤجل", "يؤجل", "جدل", "يطالب", "تطالب", "احتجاج"]
 
@@ -499,6 +504,14 @@ def main() -> int:
     seen = set(state["seen"])
     ANNOUNCED.update(state.get("announced", {}))
     pin_announced(data)
+    # Results without a real list (published by older robots) are removed.
+    bad = [r for r in data.get("results", []) if len(r.get("hashes", [])) < 3]
+    if bad:
+        data["results"] = [r for r in data["results"] if len(r.get("hashes", [])) >= 3]
+        data["updated"] = date.today().isoformat()
+        log(f"removed {len(bad)} results without a list")
+        if not DRY:
+            save(DATA, data)
     for d in data.get("deadlines", []):
         if d.get("announced") and not d.get("note") and d.get("kind") in ANNOUNCE_SUB:
             d["sub"] = ANNOUNCE_SUB[d["kind"]]
@@ -593,6 +606,9 @@ def main() -> int:
             continue
         if INIT or it.get("learn_only"):
             continue  # first run: only remember what already exists
+        if kind == "result" and any(w in it["title"] for w in RESULT_NOISE_WORDS):
+            log(f"  news about results, not a list: {it['title']}")
+            continue
         log(f"* {typ}/{kind}: {it['title']}")
         if kind == "announce":
             changed |= announce(data, typ, it)
@@ -643,8 +659,11 @@ def main() -> int:
                 dest = destinations(rows)
                 if dest:
                     entry["details"] = {h(p): d for p, d in dest.items()}
-            if rows and len(entry["hashes"]) < 3:
-                entry["hashes"] = []  # not a real list
+            if len(entry["hashes"]) < 3:
+                # No real list of PPR numbers: an article ABOUT results, an
+                # old page or a PDF we cannot read. Never publish or notify.
+                log(f"  no list of PPR numbers, skipped: {u or key}")
+                continue
             log(f"  + {entry['title']} · academy {acad} · {len(entry['hashes'])} PPR"
                 f" · {len(entry.get('details', {}))} destinations")
             results.insert(0, entry)
