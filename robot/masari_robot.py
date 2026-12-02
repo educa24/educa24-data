@@ -503,11 +503,22 @@ def main() -> int:
     state = load(STATE, {"seen": []})
     seen = set(state["seen"])
     ANNOUNCED.update(state.get("announced", {}))
+    # Contest announcements («…_news») leave the list after 60 days.
+    old_news = [d for d in data.get("deadlines", []) if str(d.get("id", "")).endswith("_news")
+                and (date.today() - date.fromisoformat(d.get("announced", "2000-01-01"))).days > 60]
+    if old_news:
+        data["deadlines"] = [d for d in data["deadlines"] if d not in old_news]
+        data["updated"] = date.today().isoformat()
+        if not DRY:
+            save(DATA, data)
     pin_announced(data)
     # Results without a real list (published by older robots) are removed.
-    bad = [r for r in data.get("results", []) if len(r.get("hashes", [])) < 3]
+    # (crmef lists name candidates by exam number / CIN, never by PPR: kept.)
+    def has_list(r):
+        return len(r.get("hashes", [])) >= 3 or (r.get("type") == "crmef" and r.get("pdf"))
+    bad = [r for r in data.get("results", []) if not has_list(r)]
     if bad:
-        data["results"] = [r for r in data["results"] if len(r.get("hashes", [])) >= 3]
+        data["results"] = [r for r in data["results"] if has_list(r)]
         data["updated"] = date.today().isoformat()
         log(f"removed {len(bad)} results without a list")
         if not DRY:
@@ -659,7 +670,9 @@ def main() -> int:
                 dest = destinations(rows)
                 if dest:
                     entry["details"] = {h(p): d for p, d in dest.items()}
-            if len(entry["hashes"]) < 3:
+            if typ2 == "crmef" and u:
+                entry["pdf"] = True  # candidates' list: opened by the reader, no PPR
+            if len(entry["hashes"]) < 3 and not entry.get("pdf"):
                 # No real list of PPR numbers: an article ABOUT results, an
                 # old page or a PDF we cannot read. Never publish or notify.
                 log(f"  no list of PPR numbers, skipped: {u or key}")
@@ -733,6 +746,26 @@ def announce(data: dict, typ: str, it: dict) -> bool:
         if last and (date.today() - date.fromisoformat(last)).days < 30:
             return False
         ANNOUNCED[typ] = date.today().isoformat()
+        # v1.1.25: the memo also appears on top of «مواعيدي الإدارية» (and in
+        # «مباريات التعليم» for students), with its link.
+        did = f"{typ}_news"
+        dl = data.setdefault("deadlines", [])
+        d = next((x for x in dl if x.get("id") == did), None)
+        if d is None:
+            d = {"id": did, "kind": typ}
+            dl.insert(0, d)
+        d.update({
+            "title": it["title"][:110],
+            "sub": "صدر إعلان جديد: اقرأ الشروط والآجال في المذكرة",
+            "label": "صدر الإعلان: " + datetime.now(timezone.utc).strftime("%d/%m/%Y"),
+            "announced": date.today().isoformat(),
+            "url": it["url"],
+            "note": "تأكد دائماً من موقع الوزارة أو الأكاديمية.",
+        })
+        pin_announced(data)
+        data["updated"] = date.today().isoformat()
+        if not DRY:
+            save(DATA, data)
         fcm_send(f"masari_{typ}", it["title"][:90],
                  "خبر جديد يخص مباراة تتابعها في «مساري المهني». تأكد من التفاصيل على موقع الوزارة.",
                  "masari")
