@@ -1,7 +1,7 @@
 {
- "run": "2026-12-04 20:48 UTC",
- "sources_answering": "45/99",
- "items": 337,
+ "run": "2026-12-04 22:51 UTC",
+ "sources_answering": "43/99",
+ "items": 354,
  "gemini": true,
  "sources": {
   "https://www.tawjihnet.net/feed/": {
@@ -171,7 +171,7 @@
    "items": 2
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9": {
-   "items": 1
+   "items": 2
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9": {
    "items": 1
@@ -195,7 +195,7 @@
    "items": 3
   },
   "https://www.educa24.ma/feeds/posts/default?alt=rss&max-results=25": {
-   "items": 1
+   "items": 0
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A3%D8%B7%D8%B1%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84": {
    "items": 22
@@ -204,13 +204,13 @@
    "items": 2
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D9%88%D9%84%D9%88%D8%AC%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B2%20%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9%20%D9%84%D9%85%D9%87%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86": {
-   "items": 16
+   "items": 18
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D9%88%D9%84%D9%88%D8%AC%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B2%20%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9%20%D9%84%D9%85%D9%87%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86": {
    "items": 3
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A%D8%A9": {
-   "items": 17
+   "items": 16
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A%D8%A9": {
    "items": 2
@@ -222,7 +222,7 @@
    "items": 0
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87%20%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A": {
-   "items": 13
+   "items": 11
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87%20%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A": {
    "items": 0
@@ -231,10 +231,10 @@
    "items": 16
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85": {
-   "items": 3
+   "items": 4
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%A1%20%D8%A3%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC": {
-   "items": 2
+   "items": 12
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%A1%20%D8%A3%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC": {
    "items": 0
@@ -246,16 +246,16 @@
    "items": 0
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9": {
-   "items": 20
+   "items": 19
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9": {
    "items": 3
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9": {
-   "items": 8
+   "items": 18
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9": {
-   "items": 8
+   "items": 7
   },
   "https://news.google.com/rss/search?hl=ar&gl=MA&ceid=MA:ar&q=%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D9%85%D9%86%D8%B5%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84": {
    "items": 19
@@ -294,7 +294,7 @@
    "items": 8
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D8%A7%D9%84%D9%86%D8%AA%D8%A7%D8%A6%D8%AC%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9%20%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20%D8%A3%D8%B7%D8%B1%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A7%D8%AA": {
-   "items": 1
+   "items": 0
   },
   "https://www.bing.com/news/search?format=rss&setlang=ar&cc=MA&q=%D9%86%D8%AA%D8%A7%D8%A6%D8%AC%20%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85": {
    "items": 3
