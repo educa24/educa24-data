@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-28",
+ "updated": "2026-12-06",
  "calendar": [
   {
    "year": "2026-2027",
@@ -146,6 +146,16 @@
   }
  ],
  "deadlines": [
+  {
+   "id": "administration_news",
+   "kind": "administration",
+   "title": "حركة الإدارة التربوية 2026 بالمغرب: الوزارة تفتح باب الترشيح والشروط الكاملة للمشاركة - Agadir24",
+   "sub": "صدر إعلان جديد: اقرأ الشروط والآجال في المذكرة",
+   "label": "صدر الإعلان: 06/12/2026",
+   "announced": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQSjlvSWlMbnhRcjBweE81dV9KSEc4SFRmRU1scUV3SkpLMjNyQmUtQkk2MVc1b3VMLXRzMTFEeHg0R1BTT0UzQmFTM1hKYlYtZk5kdVg2eWtJaUpvSk5kVFpxaG9uSk43cWItaEx4Tk5HZENQVDhfZVU0Mmg0VnZkeUdCNnFrSjNFb3dEMUczY1loNjc0aFJuZkZpZm1CdWVGc0xycVBwMzBTZEowMl9IaXptTlZPSXUtVEQ4R1VpVTdMTzVtM001blhBdldSWnVqTnZqbUEtWmZmbk9GMzEwanJDRjdDSUlUSFRfWU8zY185LTcwNXpRcGpwSjZLQndJclIweEViWjdrQ09OR0JNazdSNGVvV05JNUdCZU56U2Z2S1FDajhHQ2c5blFyREVGTzdFUzFGU0oxVVNGMkUxVGhvSEw?oc=5",
+   "note": "تأكد دائماً من موقع الوزارة أو الأكاديمية."
+  },
   {
    "id": "exam_reg_2027",
    "title": "امتحان الكفاءة المهنية",
