@@ -160,6 +160,26 @@ def strip_tags(s: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", " ", s)).strip()
 
 
+# The year a type's memo is named after, at the earliest (v1.1.27 robot):
+# Google News sometimes dates an OLD article as new (an Agadir24 article of
+# March 2026 on the «حركة الإدارة التربوية 2026» came back on 6 Dec 2026).
+# Movements are named after the spring they happen in: from September on,
+# only next year's memo is news. Promotion lists of year N come out in N+1.
+def min_year_for(typ: str) -> int:
+    t = date.today()
+    if typ in ("movement", "administration"):
+        return t.year + 1 if t.month >= 9 else t.year
+    if typ == "promotion_lists":
+        return t.year - 1
+    return t.year
+
+
+def stale_year(typ: str, title: str) -> bool:
+    """True when the title only names years that are already past for [typ]."""
+    ys = [int(y) for y in re.findall(r"20[2-3]\d", title)]
+    return bool(ys) and max(ys) < min_year_for(typ)
+
+
 def school_year_ok(text: str) -> bool:
     """Only this year's (and last year's) lists."""
     y = date.today().year
@@ -506,6 +526,10 @@ def main() -> int:
     # Contest announcements («…_news») leave the list after 60 days.
     old_news = [d for d in data.get("deadlines", []) if str(d.get("id", "")).endswith("_news")
                 and (date.today() - date.fromisoformat(d.get("announced", "2000-01-01"))).days > 60]
+    # …and at once when their title only names past years (old article
+    # dated as new by a news search).
+    old_news += [d for d in data.get("deadlines", []) if str(d.get("id", "")).endswith("_news")
+                 and d not in old_news and stale_year(d.get("kind", ""), d.get("title", ""))]
     if old_news:
         data["deadlines"] = [d for d in data["deadlines"] if d not in old_news]
         data["updated"] = date.today().isoformat()
@@ -622,6 +646,9 @@ def main() -> int:
             continue
         log(f"* {typ}/{kind}: {it['title']}")
         if kind == "announce":
+            if stale_year(typ, it["title"]):
+                log(f"  old news (past year in the title), skipped: {it['title']}")
+                continue
             changed |= announce(data, typ, it)
             continue
         for u in pdf_urls(it["url"]) or [None]:
