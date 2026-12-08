@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "calendar": [
   {
    "year": "2026-2027",
@@ -147,6 +147,17 @@
  ],
  "deadlines": [
   {
+   "id": "movement_2027",
+   "title": "الحركة الانتقالية الوطنية",
+   "sub": "صدرت المذكرة: قدّم طلب المشاركة قبل آخر أجل",
+   "label": "صدرت المذكرة: 08/12/2026",
+   "estimated": true,
+   "note": "اضغط «المذكرة الرسمية» لقراءة الشروط والآجال.",
+   "kind": "movement",
+   "announced": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wSTBtRHNyS3lGVUk4Z19rWHE4WVctb3pkX3JkSUJWVjBsMEI4cXdmU2xiYTd6VlRyVUtvanpMeWVFQ3hOU3VudEhGOA?oc=5"
+  },
+  {
    "id": "exam_reg_2027",
    "title": "امتحان الكفاءة المهنية",
    "sub": "صدرت المذكرة: سجّل الآن في منصة الوزارة قبل آخر أجل",
@@ -173,15 +184,6 @@
    "estimated": true,
    "note": "تقديري: قبل مجالس الأقسام. تأكد من مذكرة مديريتك",
    "kind": "massar"
-  },
-  {
-   "id": "movement_2027",
-   "title": "الحركة الانتقالية الوطنية",
-   "sub": "فتح باب الترشيح ثم النتائج",
-   "label": "تقديري: مارس 2027",
-   "estimated": true,
-   "note": "إشعار عند صدور المذكرة، ثم إشعار بالنتيجة ومكان انتقالك",
-   "kind": "movement"
   },
   {
    "id": "movement_regional_2027",
