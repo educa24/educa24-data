@@ -149,13 +149,9 @@
   {
    "id": "movement_2027",
    "title": "الحركة الانتقالية الوطنية",
-   "sub": "صدرت المذكرة: قدّم طلب المشاركة قبل آخر أجل",
-   "label": "صدرت المذكرة: 08/12/2026",
+   "sub": "تابع فتح باب المشاركة والمستجدات.",
    "estimated": true,
-   "note": "اضغط «المذكرة الرسمية» لقراءة الشروط والآجال.",
-   "kind": "movement",
-   "announced": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wSTBtRHNyS3lGVUk4Z19rWHE4WVctb3pkX3JkSUJWVjBsMEI4cXdmU2xiYTd6VlRyVUtvanpMeWVFQ3hOU3VudEhGOA?oc=5"
+   "kind": "movement"
   },
   {
    "id": "exam_reg_2027",
